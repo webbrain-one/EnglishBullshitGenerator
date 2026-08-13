@@ -1,3 +1,5 @@
+
+
 # EnglishBullshitGenerator
 # 狗屁不通高中英语作文生成器
 
@@ -7,6 +9,9 @@
 
 现在是第一版，UI啥都没做，简单弄了个HTML跑起来，后续我会慢慢更新语句库和UI。
 Its my first version with simple html sample, i will improve the library and make some good ui.
+
+## 使用方法
+直接双击打开 `index.html` 文件，在浏览器中输入作文主题并点击“生成”按钮即可。
 
 ## 声明：本工具生成的英语作文有时候还真TM能读通，比如下面截图这个。。仅供娱乐请勿用于考试。
 
